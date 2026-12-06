@@ -1,5 +1,6 @@
 ## 官网问题已经修复,可以正常访问,后续如有问题请邮件联系
-## 删除了无用的菜单和容易报错的项目,后续会在2025年春节后继续更新
+## 项目已恢复更新,近期仍基于SpringBoot 2.7维护,暂不升级Boot3和Vue3,更新记录见CHANGELOG.md
+
 ## 平台简介
 
 <h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">Vctgo-platform 多租户Saas快速开发平台</h1>
