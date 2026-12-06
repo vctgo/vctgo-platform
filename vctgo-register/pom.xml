@@ -101,6 +101,14 @@
 					<exclude>**/*.woff</exclude>
 					<exclude>**/*.woff2</exclude>
 					<exclude>**/*.ttf</exclude>
+					<exclude>**/*.eot</exclude>
+					<exclude>**/*.otf</exclude>
+					<exclude>**/*.png</exclude>
+					<exclude>**/*.jpg</exclude>
+					<exclude>**/*.jpeg</exclude>
+					<exclude>**/*.gif</exclude>
+					<exclude>**/*.ico</exclude>
+					<exclude>**/*.svg</exclude>
 				</excludes>
 			</resource>
 			<resource>
@@ -110,6 +118,14 @@
 					<include>**/*.woff</include>
 					<include>**/*.woff2</include>
 					<include>**/*.ttf</include>
+					<include>**/*.eot</include>
+					<include>**/*.otf</include>
+					<include>**/*.png</include>
+					<include>**/*.jpg</include>
+					<include>**/*.jpeg</include>
+					<include>**/*.gif</include>
+					<include>**/*.ico</include>
+					<include>**/*.svg</include>
 				</includes>
 			</resource>
 		</resources>

@@ -24,6 +24,9 @@
    <a style="margin-right: 5px">
            <img src="https://img.shields.io/github/forks/vctgo/vctgo-platform?logo=github" alt="vctgo-platform">
     </a>
+   <a style="margin-right: 5px" href="https://github.com/vctgo/vctgo-platform/actions/workflows/build.yml">
+           <img src="https://github.com/vctgo/vctgo-platform/actions/workflows/build.yml/badge.svg" alt="build">
+    </a>
 
 </p>
 
