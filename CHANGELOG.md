@@ -2,6 +2,7 @@
 
 ## 未发布
 
+- 升级fastjson2到2.0.66,commons-io到2.22.0,druid到1.2.28,transmittable-thread-local到2.14.5,对齐上游RuoYi-Cloud springboot2线的安全版本
 - 新增GitHub Actions前端打包检查
 - 补齐前端package-lock,与package.json中的compression-webpack-plugin和element-ui版本对齐
 - 新增GitHub Actions,推送后自动编译后端
