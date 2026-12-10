@@ -2,6 +2,7 @@
 
 ## 未发布
 
+- 升级前端axios到0.30.3,core-js到3.37.1,对齐上游RuoYi-Cloud-Vue2,js-cookie升到3.0.8修复cookie属性注入问题,同步更新锁文件
 - 升级Spring Cloud到2021.0.9,Spring Cloud Alibaba到2021.0.6.1,覆盖Tomcat到9.0.112、logback到1.2.13、Spring Framework到5.3.39,单体demo2同步对齐
 - 升级fastjson2到2.0.66,commons-io到2.22.0,druid到1.2.28,transmittable-thread-local到2.14.5,对齐上游RuoYi-Cloud springboot2线的安全版本
 - 新增GitHub Actions前端打包检查
