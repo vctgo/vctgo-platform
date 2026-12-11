@@ -128,6 +128,7 @@ PS:目前已经升级服务器,修改为阿里云3M的服务器,请大家请勿�
 #### 3.前后端启动说明
      - 1.nacos和mysql以及redis正常运行后 优先启动gateway网关和 auth服务,其他的就可以同时启动了
      - 2.前段部分,记得修改vue.config里的后端接口地址
+     - 3.前端已兼容node 17及以上版本,直接npm install后 npm run dev 或 npm run build:prod 即可,如果之前遇到 digital envelope routines::unsupported 报错,更新后不用再设置NODE_OPTIONS
 
 
 ## 一键式体验(要求linux环境)

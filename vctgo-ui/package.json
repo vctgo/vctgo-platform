@@ -5,9 +5,9 @@
   "author": "董浩然",
   "license": "MIT",
   "scripts": {
-    "dev": "vue-cli-service serve",
-    "build:prod": "vue-cli-service build",
-    "build:stage": "vue-cli-service build --mode staging",
+    "dev": "node build/run-vue-cli.js serve",
+    "build:prod": "node build/run-vue-cli.js build",
+    "build:stage": "node build/run-vue-cli.js build --mode staging",
     "preview": "node build/index.js --preview",
     "lint": "eslint --ext .js,.vue src"
   },
