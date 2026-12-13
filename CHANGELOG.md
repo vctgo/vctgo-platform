@@ -2,6 +2,8 @@
 
 ## 未发布
 
+- 新增上游RuoYi-Cloud springboot2对照差异清单,整理模块映射、禁止覆盖路径和可拣选的上游修复候选,见doc/上游springboot2对照差异清单.md
+
 ## 1.2.3 (2026-12-12)
 
 - 修复前端在node 17及以上版本启动和打包时报错 error:0308010C:digital envelope routines::unsupported,npm脚本会自动兼容,不用再手动设置NODE_OPTIONS
