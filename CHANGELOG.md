@@ -2,6 +2,7 @@
 
 ## 未发布
 
+- 前端路由白名单支持通配符匹配,数据库异常统一提示不再把sql错误返回前端,默认上传后缀去掉html和htm,nginx屏蔽actuator改用$uri判断
 - 新增上游RuoYi-Cloud springboot2对照差异清单,整理模块映射、禁止覆盖路径和可拣选的上游修复候选,见doc/上游springboot2对照差异清单.md
 
 ## 1.2.3 (2026-12-12)
