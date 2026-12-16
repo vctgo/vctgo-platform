@@ -132,11 +132,11 @@
 | B19 | b304a411 | 用户归属部门可以修改为空 | `SysUserMapper.xml` 更新时 `deptId != null and deptId != 0` | 适用 | 低 | 否 |
 | B20 | e6796c09 | 操作日志记录 DELETE 请求参数 | `LogAspect` 只处理 PUT、POST | 适用 | 低 | 否 |
 | B21 | 049ba453 | 空指针异常时也能拿到错误信息 | `LogAspect` 直接用 `e.getMessage()` | 适用 | 低 | 否 |
-| B22 | 91185005 | 代码生成同步数据库时更新 column_type | `GenTableColumnMapper.xml` 的 update 没有 column_type | 适用 | 低 | 否 |
+| B22 | 91185005 | 代码生成同步数据库时更新 column_type | `GenTableColumnMapper.xml` 的 update 没有 column_type | 适用 | 低 | 是,2026-12-16 |
 | B23 | adaa3e1d | 代码生成覆盖本地文件加开关 allowOverwrite | `GenController.genCode` 直接写本地,没有开关 | 适用 | 低,但默认不允许会改变现有行为,要在 nacos 配置里补 | 否 |
-| B24 | 57fe1c66 | Excel 数值 .0 结尾的判断改成正则 | `ExcelUtil` 还是 `endsWith(".0")` | 适用 | 低 | 否 |
-| B25 | ad988d54 | Excel 统计行改成数值类型 | `ExcelUtil` 统计行还是写成格式化后的字符串 | 适用 | 低 | 否 |
-| B26 | 6c3b01c3 | Excel 注解支持 wrapText 换行 | 没有 | 可用,属于增强 | 低 | 否 |
+| B24 | 57fe1c66 | Excel 数值 .0 结尾的判断改成正则 | `ExcelUtil` 还是 `endsWith(".0")` | 适用 | 低 | 是,2026-12-16 |
+| B25 | ad988d54 | Excel 统计行改成数值类型 | `ExcelUtil` 统计行还是写成格式化后的字符串 | 适用 | 低 | 是,2026-12-16 |
+| B26 | 6c3b01c3 | Excel 注解支持 wrapText 换行 | 没有 | 可用,属于增强 | 低 | 是,2026-12-16 |
 | B27 | b2685bf8 | Excel 多 sheet 导出 | 没有 | 可用,属于增强 | 低 | 否 |
 | B28 | 5ee178c9 | Excel 字典数据转换支持 | 没有 | 可用,属于增强,涉及 `DictUtils`,本仓字典工具和上游差别较大 | 中 | 字典是租户忽略表 |
 | B29 | 924ec0eb、3293e2fb、d29e49e2、8c49d541 | 初始密码修改提醒、密码更新周期、密码字符规则 | 本仓没有 pwd_update_date 字段和相关配置 | 可用,要加字段和 sys_config 数据 | 中 | getInfo 有租户处理 |
@@ -155,7 +155,7 @@
 | F4 | 0544b76 | 用户管理选择部门时过滤掉停用的部门 | `user/index.vue` 没有 `filterDisabledDept` | 适用 | 低 | 否 |
 | F5 | 88dc92e | 快速点击页签刷新出现 404 | `plugins/tab.js` 没有判断 `/redirect/` | 适用 | 低 | 否 |
 | F6 | 103e6c8 | 登录日志、操作日志时间检索不允许手动输入 | 两个页面的日期控件没有 `:editable="false"` | 适用 | 低 | 否 |
-| F7 | e3d327c | 用户导入没选文件或格式不对时给出提示 | `submitFileForm` 直接提交 | 适用 | 低 | 否 |
+| F7 | e3d327c | 用户导入没选文件或格式不对时给出提示 | `submitFileForm` 直接提交 | 适用 | 低 | 是,2026-12-16 |
 | F8 | 4b64cc6 | 参数键值改成多行文本 | 参数设置页还是单行输入 | 适用 | 低 | 否 |
 | F9 | 11e451e | 防重复提交间隔可以按请求自定义 | `request.js` 间隔写死 1000 | 可用,属于增强 | 低 | 是,`request.js` 里有租户请求头 |
 | F10 | b8a4b03 | 密码规则按配置 `sys.account.chrtype` 校验 | 没有 `passwordRule.js` | 依赖后端 B29 | 中 | 否 |
